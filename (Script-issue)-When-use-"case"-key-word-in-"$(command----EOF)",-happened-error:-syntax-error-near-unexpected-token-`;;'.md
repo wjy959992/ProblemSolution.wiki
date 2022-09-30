@@ -14,3 +14,12 @@ When the code follow this, show the error: syntax error near unexpected token `;
     `esac`
 `EOF`
 `)`
+
+# Reason
+"$ ("in conflict with the case text")".
+
+# Solution
+Change "$()" to "``".
+
+## Reference
+[Detailed description in Japanese](https://qiita.com/richmikan@github/items/8eebbacc73f80c18a728)
